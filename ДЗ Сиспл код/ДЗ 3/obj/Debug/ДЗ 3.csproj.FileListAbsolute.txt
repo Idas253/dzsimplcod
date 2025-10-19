@@ -1,0 +1,8 @@
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\bin\Debug\ДЗ 3.exe.config
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\bin\Debug\ДЗ 3.exe
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\bin\Debug\ДЗ 3.pdb
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\obj\Debug\ДЗ 3.csproj.AssemblyReference.cache
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\obj\Debug\ДЗ 3.csproj.CoreCompileInputs.cache
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\obj\Debug\ДЗ 3.exe
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\obj\Debug\ДЗ 3.pdb
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ 3\obj\Debug\ДЗ 3.exe.config

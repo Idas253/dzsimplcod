@@ -1,0 +1,8 @@
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\bin\Debug\ДЗ Сиспл код.exe.config
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\bin\Debug\ДЗ Сиспл код.exe
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\bin\Debug\ДЗ Сиспл код.pdb
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\obj\Debug\ДЗ Сиспл код.csproj.AssemblyReference.cache
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\obj\Debug\ДЗ Сиспл код.csproj.CoreCompileInputs.cache
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\obj\Debug\ДЗ Сиспл код.exe
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\obj\Debug\ДЗ Сиспл код.pdb
+C:\Users\perde\source\repos\ДЗ Сиспл код\ДЗ Сиспл код\obj\Debug\ДЗ Сиспл код.exe.config
